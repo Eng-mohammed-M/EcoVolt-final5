@@ -1,0 +1,10 @@
+{
+  "name": "EcoVolt",
+  "short_name": "EcoVolt",
+  "dir": "rtl",
+  "lang": "ar",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#10b981"
+}
